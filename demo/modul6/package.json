@@ -1,17 +1,16 @@
 {
     "private": true,
     "scripts": {
-        "dev": "npm run development",
-        "development": "mix",
-        "watch": "mix watch",
-        "watch-poll": "mix watch -- --watch-options-poll=1000",
-        "hot": "mix watch --hot",
+        "dev": "echo \"Static assets are served from public/\"",
+        "development": "echo \"Static assets are served from public/\"",
+        "watch": "echo \"Static assets are served from public/\"",
+        "watch-poll": "echo \"Static assets are served from public/\"",
+        "hot": "echo \"Static assets are served from public/\"",
         "prod": "npm run production",
-        "production": "mix --production"
+        "production": "echo \"Static assets are served from public/\""
     },
     "devDependencies": {
         "axios": "^1.23.0",
-        "laravel-mix": "^6.0.6",
         "lodash": "^4.18.1",
         "postcss": "^8.5.35"
     }
